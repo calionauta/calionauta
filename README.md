@@ -57,11 +57,10 @@ my work moves across four fronts:
 | 🗺️ [sessionmap](https://github.com/calionauta/sessionmap) | real-time markdown <> mind map |
 | 🔄 [agent-sync](https://github.com/calionauta/agent-sync) | agent configuration sync ecosystem |
 | 🌐 [agent-sync-public](https://github.com/calionauta/agent-sync-public) | public-facing agent sync & skill distribution |
-| ⚡ [datastar-lint](https://github.com/calionauta/datastar-lint) | linter for datastar HTML attributes. language-agnostic. |
+| ⚡ [datastar-lint](https://github.com/calionauta/datastar-lint) | multi-language linter for datastar — HTML/Templ/TSX/JSX attributes plus Go, Python and TypeScript backend SDK calls. |
 | 🖥️ [server-blueprint](https://github.com/calionauta/server-blueprint) | versioned blueprint of the server stack. sanitized configs, scripts, runbook, agent skills, rebuild-from-scratch procedure |
-| 🤖 [stelow](https://github.com/calionauta/stelow) | opinionated agentic product workflow orchestrator for ai agents and humans. ai agents less like coding assistants, more like cross-functional product team |
 | 🛡️ [leakguard](https://github.com/calionauta/leakguard) | secret-exposure seatbelt for ai coding agents - blocks credential paths, blocks egress, redacts tool output. one detection engine ([betterleaks](https://github.com/betterleaks/betterleaks), 471 rules), two hosts: pi.dev and opencode. |
-| 🔧 [pi-tool-repair-layer](https://github.com/calionauta/pi-tool-repair-layer) | pi extension that fixes llm tool call errors |
+| 📄 [docsite](https://github.com/calionauta/docsite) | one docs-site engine vendored per project, with a Chromium layout test over 9 widths and llms.txt for agents. zero npm deps at build time |
 ---
 
 ## 📖 free e-books (brazilian portuguese)
