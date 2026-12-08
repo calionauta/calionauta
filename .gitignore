@@ -1,0 +1,4 @@
+# engram: o pin de projeto e versionado; o resto do estado local nao.
+!.engram/
+.engram/*
+!.engram/config.json
