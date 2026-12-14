@@ -27,11 +27,11 @@ my work moves across four fronts:
 - created the **[triple track agile](https://calionauta.medium.com/triple-track-agile-problem-space-solution-space-81c2c6b7bf24)** approach. used in product leadership training at product schools in Brazil.
 - wrote 2 ebooks: *building products with short learning cycles* and *strategy and innovation with jobs to be done*, in portuguese.
 - created **[timeproduto.](https://timeproduto.vercel.app/)** where i map product workflow stages, tools for each, and publish articles on product careers, design, dev, and ai impact — all in portuguese.
-- **[`stelow`](https://github.com/calionauta/stelow)**, opinionated agentic product workflows and strategies.
+- **[`stelow`](https://github.com/calionauta/stelow)**, 34 portable product-strategy skills for ai agents — research a space, critique a plan, shape a proposal.
 
 ### 🟢 building with ai agents, for humans + AI agents
 
-- 🔄 opinionated agentic product workflows, single-binary zero-dependency web boilerplate ai-ready, and autonomous pipelines.
+- 🔄 portable product-strategy skills for ai agents, a single-binary zero-dependency web foundation, and durable client automations.
 - explore my 📌 [pinned projects](#-pinned-projects)
  
 ### 🟢 culture & organizational design
@@ -51,16 +51,16 @@ my work moves across four fronts:
 
 | project | description |
 |---------|-------------|
-| ⭐ 🐹 [gogogo](https://github.com/calionauta/gogogo) | agent-native product foundation in go |
-| ⭐ 🤖 [stelow](https://github.com/calionauta/stelow) | opinionated agentic product workflow orchestrator for ai agents and humans. ai agents less like coding assistants, more like cross-functional product team. visual host: [bb-plugin-stelow](https://github.com/calionauta/bb-plugin-stelow) |
-| ⭐ ⚙️ [turvez](https://github.com/calionauta/turvez) | solo consultancy runtime for durable client automations. dagnats + 1 go worker, git-versioned recipes, human approvals, per-client fieldbooks |
-| 🗺️ [sessionmap](https://github.com/calionauta/sessionmap) | real-time markdown <> mind map |
-| 🔄 [agent-sync](https://github.com/calionauta/agent-sync) | agent configuration sync ecosystem |
-| 🌐 [agent-sync-public](https://github.com/calionauta/agent-sync-public) | public-facing agent sync & skill distribution |
+| ⭐ 🐹 [gogogo](https://github.com/calionauta/gogogo) | agent-native product foundation in go: backend, frontend, database, auth, jobs, realtime, durable workflows and offline writes in one binary. cli + mcp server so an agent ships the product |
+| ⭐ 🤖 [stelow](https://github.com/calionauta/stelow) | 34 portable product-strategy skills for ai agents — research an opportunity space, critique a plan, compare architectures, shape a proposal. no stage machine, no orchestrator. visual host: [bb-plugin-stelow](https://github.com/calionauta/bb-plugin-stelow) (research and explore boards, one inbox) |
+| ⭐ ⚙️ [turvez](https://github.com/calionauta/turvez) | solo consultancy runtime for durable client automations: client contract, recipes and gates in git, agent drafts, tests gate, you approve. one folder per client, extractable to dedicated infra |
+| 🗺️ [sessionmap](https://github.com/calionauta/sessionmap) | real-time mind map for facilitators: offline, syncs across tabs and devices, encrypted backups, pt + en |
+| 🔄 [agent-sync](https://github.com/calionauta/agent-sync) | python cli that syncs agent configs and skills across 9+ clis and ides, distributing public skills via npx |
+| 🌐 [agent-sync-public](https://github.com/calionauta/agent-sync-public) | public agent + skill tree pinned by vendor.lock.yaml, for agent-sync to vendor |
 | ⚡ [datastar-lint](https://github.com/calionauta/datastar-lint) | multi-language linter for datastar — HTML/Templ/TSX/JSX attributes plus Go, Python and TypeScript backend SDK calls. |
-| 🖥️ [agent-harness-blueprint](https://github.com/calionauta/agent-harness-blueprint) | versioned blueprint of the server stack. sanitized configs, scripts, runbook, agent skills, rebuild-from-scratch procedure |
-| 🛡️ [leakguard](https://github.com/calionauta/leakguard) | secret-exposure seatbelt for ai coding agents - blocks credential paths, blocks egress, redacts tool output. one detection engine ([betterleaks](https://github.com/betterleaks/betterleaks), 471 rules), two hosts: pi.dev and opencode. |
-| 📄 [docsite](https://github.com/calionauta/docsite) | one docs-site engine vendored per project, with a Chromium layout test over 9 widths and llms.txt for agents. zero npm deps at build time |
+| 🖥️ [agent-harness-blueprint](https://github.com/calionauta/agent-harness-blueprint) | versioned source of truth for an agent harness and the server it runs on: sanitized configs, operational scripts, runbook, rebuild procedure, four host shapes. carries the note-writing skills; notes live in a separate vault |
+| 🛡️ [leakguard](https://github.com/calionauta/leakguard) | secret detection policy + fail-closed commit gate: 4 rules and scoped allowlists on top of [betterleaks](https://github.com/betterleaks/betterleaks) (467 rules). not a runtime extension — it does not block tool calls, redact output, or sandbox a session |
+| 📄 [docsite](https://github.com/calionauta/docsite) | one docs-site engine vendored per project: markdown → html, llms.txt for agents, browser layout test over 9 widths. zero npm deps at build time |
 ---
 
 ## 📖 free e-books (brazilian portuguese)
